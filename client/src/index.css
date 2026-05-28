@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.25);
+}
+
+.prose {
+  max-width: none;
+}
+
+.ql-toolbar.ql-snow,
+.ql-container.ql-snow {
+  border-color: rgb(226 232 240) !important;
+}
+
+.dark .ql-toolbar.ql-snow,
+.dark .ql-container.ql-snow {
+  border-color: rgb(30 41 59) !important;
+}
+
+.dark .ql-toolbar.ql-snow {
+  background: rgb(15 23 42);
+}
+
+.dark .ql-container.ql-snow {
+  background: rgb(2 6 23);
+}
